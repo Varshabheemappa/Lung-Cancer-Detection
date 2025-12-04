@@ -1,0 +1,8 @@
+tensorflow>=2.10,<2.14
+numpy
+scikit-learn
+pillow
+matplotlib
+shap>=0.41
+tqdm
+Flask>=3.0

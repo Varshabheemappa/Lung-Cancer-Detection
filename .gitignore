@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific - large files and outputs
+data/raw/
+web_uploads/
+web_explanations/
+explanations/
+eval/
+*.npy
+*.npz
+
+# Model files (large - consider using Git LFS if needed)
+models/**/*.h5
+models/**/resnet_saved/
+models/**/logs/
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Feedback data (optional - remove if you want to track it)
+feedback_data.json
+

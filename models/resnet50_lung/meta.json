@@ -1,0 +1,12 @@
+{
+  "class_names": [
+    "benign",
+    "malignant",
+    "normal"
+  ],
+  "counts": {
+    "benign": 96,
+    "malignant": 448,
+    "normal": 333
+  }
+}
